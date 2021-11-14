@@ -1,1 +1,1 @@
-Welcome to the fioredev wiki!
+Welcome!  The purpose of this project is to create a website for an agency that provides web-development services.
