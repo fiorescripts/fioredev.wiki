@@ -1,14 +1,20 @@
-Welcome to the fioredev wiki!
-
-Purpose: This project is for the design, development, and documentation for a custom website (fioredev.com).
-
 # Scope of Project
 
+This project involves the build for a custom website for an agency that provides web development services.  
+
+Project Skills:
 * Web Development 
 * Web Design
 * Brand Development
 * Graphic Design
 
+# Stack
+
+* ECMA6
+* HTML
+* CSS3
+* PHP
+* MySQL
 
 # Site Pages
 
